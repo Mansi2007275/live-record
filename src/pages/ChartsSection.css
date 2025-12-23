@@ -1,0 +1,33 @@
+.charts-container {
+  background: #1e1e2f;
+  color: white;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  margin: 20px;
+}
+
+.chart-buttons button {
+  margin: 10px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #00bfff, #0077ff);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.chart-buttons button:hover {
+  background: linear-gradient(90deg, #0077ff, #00bfff);
+  transform: scale(1.05);
+}
+
+.chart-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 25px;
+}

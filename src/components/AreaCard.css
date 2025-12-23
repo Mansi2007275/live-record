@@ -1,0 +1,93 @@
+/* .area-card {
+  background: white;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  width: 250px;
+}
+
+.area-card:hover {
+  transform: translateY(-5px) scale(1.03);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.status-badge {
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: bold;
+  color: white;
+}
+
+.status-badge.stable {
+  background-color: #2ecc71;
+}
+
+.status-badge.moderate {
+  background-color: #f1c40f;
+}
+
+.status-badge.critical {
+  background-color: #e74c3c;
+}
+
+.problem-count {
+  font-size: 22px;
+  font-weight: bold;
+  color: #0077cc;
+  margin: 8px 0;
+}
+
+.progress-bar {
+  background: #eee;
+  height: 8px;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+.progress {
+  height: 100%;
+  transition: width 0.5s ease;
+}
+
+.progress.stable {
+  background-color: #2ecc71;
+}
+
+.progress.moderate {
+  background-color: #f1c40f;
+}
+
+.progress.critical {
+  background-color: #e74c3c;
+}
+
+.updated-text {
+  font-size: 12px;
+  color: gray;
+  margin-bottom: 10px;
+}
+
+.view-btn {
+  padding: 6px 10px;
+  border: none;
+  background-color: #0077cc;
+  color: white;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.view-btn:hover {
+  background-color: #005fa3;
+} */
